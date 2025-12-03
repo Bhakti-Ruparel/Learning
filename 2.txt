@@ -1,1 +1,3 @@
 to add all files in staging use git add .
+
+to restore deleted files we use git restore 2.txt

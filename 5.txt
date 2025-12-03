@@ -1,1 +1,3 @@
 To restore we use git restore 2.txt
+
+We use git log to see out previous commits
