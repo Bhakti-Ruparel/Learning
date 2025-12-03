@@ -1,0 +1,1 @@
+to add all files in staging use git add .
